@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Location Mobylette Mayenne (53) & Véhicules Anciens | Balades Vintage</title>
+  <meta name="description"
+    content="Spécialiste de la location de mobylettes vintage et véhicules anciens dans le Sud Mayenne (53000). Balades libres ou guidées, mariages, séminaires. Réservez votre escapade rétro." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════ NAV ════════════════ -->
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Balades Vintage Mayenne – retour à l'accueil">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5.5" cy="17.5" r="2.5"></circle>
+            <circle cx="18.5" cy="17.5" r="2.5"></circle>
+            <path d="M15 6a3 3 0 1 0-6 0v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V6z"></path>
+            <path d="M12 10v4"></path>
+            <path d="M8.5 14H4v-1.5a3.5 3.5 0 0 1 3.5-3.5h0"></path>
+            <path d="M15.5 14H20v-1.5a3.5 3.5 0 0 0-3.5-3.5h0"></path>
+          </svg>
+        </span>
+        <span class="logo-text">Balades Vintage<small>Mayenne</small></span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="#services">Nos formules</a></li>
+          <li><a href="#flotte">La Flotte</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#a-vendre">À vendre</a></li>
+          <li><a href="#temoignages">Avis</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="btn-nav">Réserver</a></li>
+        </ul>
+      </nav>
+
+      <!-- Overlay sombre derrière le menu mobile -->
+      <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false"
+        aria-controls="nav-links">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ════════════════ HERO ════════════════ -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-video-wrap">
+        <video class="hero-video" autoplay muted loop playsinline poster="hero.png" aria-hidden="true">
+          <source src="video-mayenne.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Sud Mayenne (53) · Événements · Slow Tourisme</p>
+        <h1 id="hero-title" class="hero-title">
+          Location de véhicules anciens et mobylettes en Mayenne
+        </h1>
+        <p class="hero-subtitle">
+          Enfilez votre casque et laissez les chemins du Sud Mayenne (53000) vous guider.
+          Location de deux-roues vintage et 2CV pour des souvenirs d'époque inoubliables.
+        </p>
+        <a href="#contact" class="btn btn-primary btn-large">
+          <span>Vérifier les disponibilités</span>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <div class="hero-badges" role="list" aria-label="Points forts">
+          <span class="badge" role="listitem">✓ Sans permis (50 cc)</span>
+          <span class="badge" role="listitem">✓ Équipement inclus</span>
+          <span class="badge" role="listitem">✓ Balades libres ou guidées</span>
+          <span class="badge" role="listitem">✓ À partir de 30 €/h</span>
+        </div>
+      </div>
+
+      <a href="#services" class="hero-scroll-arrow" aria-label="Découvrir nos formules">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- ════════════════ SERVICES ════════════════ -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <p class="section-label">Ce que nous proposons</p>
+        <h2 id="services-title" class="section-title">Nos formules<br>pour chaque aventure</h2>
+        <p class="section-intro">
+          Location libre ou balade guidée, deux heures ou toute une journée : choisissez la formule
+          qui vous correspond, seul·e, en couple ou en groupe.
+        </p>
+
+        <div class="cards-grid">
+
+          <article class="card" aria-labelledby="svc-libre-title">
+            <div class="card-img-wrap">
+              <img src="hero.png" alt="Mobylette vintage en libre sur une route bocagère de Mayenne" loading="lazy" />
+              <span class="card-badge">Location 53000</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                  <line x1="8" y1="2" x2="8" y2="18"></line>
+                  <line x1="16" y1="6" x2="16" y2="22"></line>
+                </svg>
+              </div>
+              <h3 id="svc-libre-title">Location libre</h3>
+              <p>Partez à votre rythme avec nos itinéraires fléchés. La mobylette est à vous pour la durée choisie,
+                casque et équipement inclus, caution simple.</p>
+              <ul class="service-features">
+                <li>✓ 2 h · 4 h · journée (8 h)</li>
+                <li>✓ 3 circuits balisés fournis</li>
+                <li>✓ Carte papier &amp; QR code GPS</li>
+                <li>✓ Assistance téléphonique incluse</li>
+              </ul>
+              <a href="#tarifs" class="btn btn-outline">Voir les tarifs</a>
+            </div>
+          </article>
+
+          <article class="card featured-card" aria-labelledby="svc-guide-title">
+            <div class="card-img-wrap">
+              <img src="service_balade.png" alt="Groupe guidé en mobylettes vintage dans la campagne mayennaise"
+                loading="lazy" />
+              <span class="card-badge badge-featured">Coup de cœur en Mayenne</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <h3 id="svc-guide-title">Balade accompagnée &amp; guidée</h3>
+              <p>Un guide passionné vous emmène sur des routes secrètes, vous raconte l'histoire du bocage et vous fait
+                découvrir des adresses locales insolites.</p>
+              <ul class="service-features">
+                <li>✓ Durée : 2 h à 8 h selon formule</li>
+                <li>✓ Guide local certifié</li>
+                <li>✓ Pauses pique-nique producteurs</li>
+                <li>✓ Max 8 participants par groupe</li>
+              </ul>
+              <a href="#tarifs" class="btn btn-primary">Voir les tarifs</a>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="svc-event-title">
+            <div class="card-img-wrap">
+              <img src="fleet_mobylettes.png" alt="Flotte de mobylettes pour mariages et événements de groupe"
+                loading="lazy" />
+              <span class="card-badge">Privatisation</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                  </path>
+                </svg>
+              </div>
+              <h3 id="svc-event-title">Événements &amp; Groupes</h3>
+              <p>Mariage champêtre, EVG / EVJF inoubliable, séminaire, anniversaire… Privatisez notre flotte pour une
+                expérience unique et rétro en plein bocage.</p>
+              <ul class="service-features">
+                <li>✓ Groupes de 2 à 15 véhicules</li>
+                <li>✓ 2CV avec chauffeur disponible</li>
+                <li>✓ Décoration &amp; mise en scène</li>
+                <li>✓ Devis personnalisé sous 24h</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Demander un devis</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ L'EXPÉRIENCE INCLUSE & LE GUIDE DU PILOTE ════════════════ -->
+    <section id="infos-pratiques" class="section section-alt" aria-labelledby="equip-title">
+      <div class="container container-large">
+        <div class="info-split">
+
+          <div id="equipement" class="info-col">
+            <p class="section-label">L'offre Balades Vintage</p>
+            <h2 id="equip-title" class="section-title">Prêt à partir,<br>tout est compris !</h2>
+            <p class="section-intro">
+              Vous arrivez les mains dans les poches. Votre réservation inclut systématiquement tout le nécessaire pour
+              une balade sécurisée sur les routes du Sud Mayenne (53000).
+            </p>
+
+            <div class="detailed-conditions">
+              <ul class="premium-list">
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>La location du véhicule ancien :</strong> mobylette ou 2CV révisée avec le
+                  plus grand soin par nos experts.</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>L'équipement de sécurité obligatoire :</strong> Casques jet ou intégral (du S
+                  au XL) et gants certifiés, nettoyés et adaptés à la saison.</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>Le carburant inclus :</strong> Plein d'essence assuré pour la demi-journée ou
+                  la journée (pas de passage en station !).</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>Les accessoires utiles :</strong> Antivol robuste, authentique sacoche en cuir
+                  vintage pour vos affaires, et support smartphone pour suivre le GPS.</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>Les assurances :</strong> Responsabilité civile incluse (attention : ne
+                  dispense pas de la caution pour les dommages causés à vos torts).</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg></span> <strong>Assistance Mayenne :</strong> En cas de panne ou de crevaison imprévue, notre
+                  équipe locale intervient et remplace si possible la mobylette.</li>
+                <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg></span> <strong>En option :</strong> Nous pouvons organiser des planches à déguster ou pauses
+                  vins selon vos envies sur nos parcours guidés.</li>
+              </ul>
+
+              <div class="equip-reassurance" role="note" style="margin-top: 2rem;">
+                <span class="reassurance-icon" aria-hidden="true">
+                  <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </span>
+                <p>
+                  <strong>Partez serein !</strong>
+                  La location de véhicules d'époque demande de l'entretien. Notre numéro d'assistance est fourni avant
+                  chaque départ pour intervenir prestement à travers les sentiers du 53.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div id="regles" class="info-col guide-pilote-box">
+            <h2 id="regles-title" class="section-title">Le guide du bon pilote</h2>
+            <p style="margin-bottom: 2rem; color: var(--clr-brown);">Afin que la location en Mayenne reste un pur
+              plaisir, voici nos règles de conduite d'or :</p>
+
+            <ul class="premium-list">
+              <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                  </svg></span> <strong>Permis & Âge :</strong> Être détenteur d’un permis de conduire (A, B ou AM) et
+                être majeur (ou né avant 1988 si sans permis).</li>
+
+              <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                  </svg></span> <strong>Sécurité vestimentaire :</strong> Les <strong>chaussures fermées</strong> et un
+                <strong>pantalon</strong> sont obligatoires pour des raisons de chutes. Même en plein été, couvrez vos
+                bras pour ne pas souffrir des graviers ou d'un frelon de passage.
+              </li>
+
+              <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg></span> <strong>Maniabilité prudente :</strong> Les routes de campagne du sud Mayenne sont
+                partagées (tracteurs, cyclistes). Roulez à votre rythme modéré, profitez du slow tourisme. Ne jouez pas
+                aux Fangios.</li>
+
+              <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                  </svg></span> <strong>Tolérance Alcool Zéro :</strong> Pour votre sécurité et la sauvegarde de nos
+                perles vintage, la conduite en état d'ivresse est interdite. (Des crachoirs sont fournis en option
+                vigne).</li>
+
+              <li><span class="cl-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg></span> <strong>Caution :</strong> Le dépôt d'une empreinte bancaire non encaissée est exigé
+                avant la location, accompagné de votre bonne humeur évidente !</li>
+            </ul>
+
+            <div class="conditions-links" style="margin-top: 3rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#contrat-location" class="btn btn-outline" target="_blank">Lire le contrat de location</a>
+              <a href="#cgv" class="btn btn-outline" target="_blank">Lire nos CGV</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ FLOTTE ════════════════ -->
+    <section id="flotte" class="section" aria-labelledby="flotte-title">
+      <div class="container">
+        <p class="section-label">Notre garage</p>
+        <h2 id="flotte-title" class="section-title">La Flotte –<br>Des bijoux d'époque</h2>
+        <p class="section-intro">
+          Chaque véhicule est entretenu avec soin et révisé avant chaque location.
+          Nos mobylettes et notre 2CV sont de véritables stars sur roues.
+        </p>
+
+        <div class="fleet-grid">
+
+          <article class="fleet-card" aria-labelledby="fleet-moby-title">
+            <div class="fleet-img-wrap">
+              <img src="fleet_mobylettes.png" alt="8 mobylettes Peugeot 103 et Motobécane vintage restaurées"
+                loading="lazy" />
+              <div class="fleet-count" aria-label="8 mobylettes disponibles">
+                <span class="fleet-number">8</span>
+                <span class="fleet-label">Mobylettes</span>
+              </div>
+            </div>
+            <div class="fleet-info">
+              <h3 id="fleet-moby-title">Les Mobylettes Vintage</h3>
+              <p>
+                Notre collection de <strong>8 mobylettes</strong> Peugeot 103 et Motobécane
+                des années 70–80, entièrement restaurées. 50 cc.
+              </p>
+              <div class="fleet-specs">
+                <span class="spec-tag">50 cc</span>
+                <span class="spec-tag">Peugeot 103</span>
+                <span class="spec-tag">Motobécane</span>
+                <span class="spec-tag">Sans permis*</span>
+                <span class="spec-tag">Années 70–80</span>
+              </div>
+              <p class="fleet-note">* BSR recommandé ou permis B. Voir FAQ.</p>
+            </div>
+          </article>
+
+          <article class="fleet-card fleet-card-2cv" aria-labelledby="fleet-2cv-title">
+            <div class="fleet-img-wrap">
+              <img src="fleet_2cv.png" alt="Citroën 2CV Dolly 1980 crème, gaée devant un mur de pierre en Mayenne"
+                loading="lazy" />
+              <div class="fleet-count fleet-count-gold" aria-label="1 2CV disponible">
+                <span class="fleet-number">1</span>
+                <span class="fleet-label">2CV</span>
+              </div>
+            </div>
+            <div class="fleet-info">
+              <h3 id="fleet-2cv-title">La Citroën 2CV</h3>
+              <p>
+                Notre <strong>2CV "Dolly" de 1980</strong>, restaurée à l'identique.
+                Idéale pour les mariages, escapades romantiques ou pour accompagner
+                un groupe de mobylettes avec style.
+              </p>
+              <div class="fleet-specs">
+                <span class="spec-tag">Permis B</span>
+                <span class="spec-tag">4 places</span>
+                <span class="spec-tag">1980</span>
+                <span class="spec-tag">Mariage</span>
+                <span class="spec-tag">Chauffeur possible</span>
+              </div>
+              <p class="fleet-note">* Option chauffeur disponible pour les mariages.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="fleet-cta-wrap">
+          <a href="les-mobylettes.html" class="btn btn-primary btn-large">
+            <span>Découvrir nos mobylettes en galerie</span>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ TARIFS ════════════════ -->
+    <section id="tarifs" class="section section-alt" aria-labelledby="tarifs-title">
+      <div class="container">
+        <p class="section-label">Nos prix</p>
+        <h2 id="tarifs-title" class="section-title">Tarifs clairs,<br>sans surprise</h2>
+        <p class="section-intro">
+          Tous les équipements et carburants sont garantis inclus. Explorez nos offres ci-dessous
+          ou contactez-nous pour concocter un événement sur-mesure au départ du Sud Mayenne.
+        </p>
+
+        <!-- Onglets de navigation des tarifs -->
+        <div class="pricing-tabs" role="tablist" aria-label="Choisir une formule">
+          <button class="pricing-tab-btn active" role="tab" id="tab-libre" aria-selected="true"
+            aria-controls="panel-libre" data-tab="libre">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              style="margin-right: 0.4rem; transform: translateY(3px);">
+              <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+              <line x1="8" y1="2" x2="8" y2="18"></line>
+              <line x1="16" y1="6" x2="16" y2="22"></line>
+            </svg>
+            Location libre</button>
+          <button class="pricing-tab-btn" role="tab" id="tab-guide" aria-selected="false" aria-controls="panel-guide"
+            data-tab="guide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              style="margin-right: 0.4rem; transform: translateY(3px);">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+            Balade guidée</button>
+          <button class="pricing-tab-btn" role="tab" id="tab-event" aria-selected="false" aria-controls="panel-event"
+            data-tab="event">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              style="margin-right: 0.4rem; transform: translateY(3px);">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+              </path>
+            </svg>
+            Événements</button>
+        </div>
+
+        <!-- ── Panneau : Location libre ── -->
+        <div class="pricing-panel active" id="panel-libre" role="tabpanel" aria-labelledby="tab-libre">
+          <p class="pricing-panel-intro">
+            <strong>Location libre (Caution bancaire non encaissée exigée).</strong>
+            L'idéal pour les locaux de Mayenne (53) et petits groupes autonomes souhaitant prendre le temps d'explorer
+            les villages mayennais par eux-mêmes.
+          </p>
+          <div class="pricing-grid pricing-grid-3">
+
+            <article class="pricing-card" aria-labelledby="prix-libre-1">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg></span>
+                <h3 id="prix-libre-1">2 heures</h3>
+                <p class="pricing-duration">L'échappée belle express</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">60 €</span>
+                <span class="price-suffix"></span>
+                <span class="price-unit">par mobylette · soit 30 €/h</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ 1 itinéraire balisé Mayenne inclus</li>
+                <li>✓ Initiation rapide à la conduite</li>
+                <li>✓ Parfait pour les débutants</li>
+                <li>✓ Idéal pour un créneau court</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Réserver</a>
+            </article>
+
+            <article class="pricing-card pricing-featured" aria-labelledby="prix-libre-2">
+              <div class="pricing-badge">L'expérience de choix</div>
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                  </svg></span>
+                <h3 id="prix-libre-2">Demi-journée</h3>
+                <p class="pricing-duration">4 heures de liberté</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">110 €</span>
+                <span class="price-unit">par mobylette · soit 27,50 €/h</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Choix parmi 3 grands circuits</li>
+                <li>✓ Rythme détendu avec pauses photos</li>
+                <li>✓ Immersion dans les villages typiques</li>
+                <li>✓ Assez long pour un vrai bol d'air</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Réserver ma demi-journée</a>
+            </article>
+
+            <article class="pricing-card" aria-labelledby="prix-libre-3">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 18a5 5 0 0 0-10 0"></path>
+                    <line x1="12" y1="9" x2="12" y2="2"></line>
+                    <line x1="4.22" y1="10.22" x2="2" y2="8"></line>
+                    <line x1="19.78" y1="10.22" x2="22" y2="8"></line>
+                  </svg></span>
+                <h3 id="prix-libre-3">Journée complète</h3>
+                <p class="pricing-duration">8 heures d'évasion</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">200 €</span>
+                <span class="price-unit">par mobylette · soit 25 €/h</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Exploration totale du Sud Mayenne</li>
+                <li>✓ Temps parfait pour pique-niquer</li>
+                <li>✓ Combine plusieurs itinéraires</li>
+                <li>✓ Retour aux portes de la soirée</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Réserver ma journée</a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ── Panneau : Balade guidée ── -->
+        <div class="pricing-panel" id="panel-guide" role="tabpanel" aria-labelledby="tab-guide">
+          <p class="pricing-panel-intro">
+            <strong>Un guide local du sud de la Mayenne vous chouchoute.</strong>
+            Tarifs par personne (minimum 2 inscrits). Découvrez nos chemins ruraux et producteurs d'exception
+            sereinement.
+          </p>
+          <div class="pricing-grid pricing-grid-3">
+
+            <article class="pricing-card" aria-labelledby="prix-guide-1">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M12 21.35C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                    </path>
+                  </svg></span>
+                <h3 id="prix-guide-1">Balade 2 h</h3>
+                <p class="pricing-duration">Découverte express accompagnée</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">75 €</span>
+                <span class="price-unit">par personne</span>
+                <span class="price-note">soit ~37,50 €/h/pers</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Conduite encadrée par un guide</li>
+                <li>✓ Aucune charge d'itinéraire en tête</li>
+                <li>✓ Anecdotes et faits d'histoire locale</li>
+                <li>✓ Groupe intimiste max. 8 pers.</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Réserver</a>
+            </article>
+
+            <article class="pricing-card pricing-featured" aria-labelledby="prix-guide-2">
+              <div class="pricing-badge">Coup de cœur</div>
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M17 9l-5 5-5-5M12 12.8V2"></path>
+                  </svg></span>
+                <h3 id="prix-guide-2">Demi-journée guidée</h3>
+                <p class="pricing-duration">4 heures d'immersion locale</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">130 €</span>
+                <span class="price-unit">par personne</span>
+                <span class="price-note">soit ~32,50 €/h/pers</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Plongée rurale au cœur du bocage</li>
+                <li>✓ Arrêt dégustation chez un producteur</li>
+                <li>✓ Points de vue panoramiques</li>
+                <li>✓ Parfait pour un lâcher prise absolu</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Réserver ma demi-journée</a>
+            </article>
+
+            <article class="pricing-card" aria-labelledby="prix-guide-3">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                    <line x1="9" y1="3" x2="9" y2="18"></line>
+                    <line x1="15" y1="6" x2="15" y2="21"></line>
+                  </svg></span>
+                <h3 id="prix-guide-3">Journée guidée</h3>
+                <p class="pricing-duration">8 heures format Premium</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">240 €</span>
+                <span class="price-unit">par personne</span>
+                <span class="price-note">soit 30 €/h/pers</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Pique-nique artisanal inclus sur le pacrours</li>
+                <li>✓ Excursions insolites secrètes</li>
+                <li>✓ Rythme slow-tourisme garanti</li>
+                <li>✓ Le nec plus ultra de la Mayenne rétro</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Réserver ma journée</a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ── Panneau : Événements ── -->
+        <div class="pricing-panel" id="panel-event" role="tabpanel" aria-labelledby="tab-event">
+          <p class="pricing-panel-intro">
+            <strong>Privatisation de la flotte d'époque.</strong>
+            Mariage, EVG, EVJF, séminaire. Nous organisons vos plus beaux moments, ambiance champêtre garantie. Devis
+            24h.
+          </p>
+          <div class="pricing-grid">
+
+            <article class="pricing-card pricing-featured" aria-labelledby="prix-event-1">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg></span>
+                <h3 id="prix-event-1">Mariage Original</h3>
+                <p class="pricing-duration">Journée complète ou cortège</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">Sur devis</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Flotte pouvant inclure la Citroën 2CV</li>
+                <li>✓ Service chauffeur (Option 2CV)</li>
+                <li>✓ Décoration vintage et gros nœuds</li>
+                <li>✓ Arrivée spectaculaire des mariés et invités</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Demander un devis mariage</a>
+            </article>
+
+            <article class="pricing-card" aria-labelledby="prix-event-2">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 2v20"></path>
+                    <path d="M7 2v20"></path>
+                    <path d="M17 12H7"></path>
+                    <path d="M3 7h18"></path>
+                    <path d="M3 17h18"></path>
+                  </svg></span>
+                <h3 id="prix-event-2">EVG / EVJF</h3>
+                <p class="pricing-duration">L'activité incontournable</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">Sur devis</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Groupes de 4 à 15 joyeux larrons</li>
+                <li>✓ Parcours personnalisé avec surprises</li>
+                <li>✓ Décoration thématique possible</li>
+                <li>✓ Les plus belles photos du week-end garanties</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Demander un devis EVG/EVJF</a>
+            </article>
+
+            <article class="pricing-card" aria-labelledby="prix-event-3">
+              <div class="pricing-header">
+                <span class="pricing-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                    <rect x="1" y="3" width="22" height="5"></rect>
+                    <line x1="10" y1="12" x2="14" y2="12"></line>
+                  </svg></span>
+                <h3 id="prix-event-3">Séminaire / Team building</h3>
+                <p class="pricing-duration">Oxygénez vos équipes</p>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">Sur devis</span>
+              </div>
+              <ul class="pricing-features premium-list-small">
+                <li>✓ Jusqu'à 15 mobylettes & participants</li>
+                <li>✓ Formule cohésion d'équipe inédite</li>
+                <li>✓ Salle de réunion partenaire possible</li>
+                <li>✓ Repas traiteur de producteurs incluable</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline">Demander un devis séminaire</a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Carte cadeau -->
+        <div class="gift-card-section">
+          <div class="gift-card-content">
+            <span class="gift-icon" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="18" height="14" rx="2" ry="2"></rect>
+                <line x1="12" y1="8" x2="12" y2="22"></line>
+                <path d="M12 8c0-3.5-3.8-5-6-3-2.5 2.3-1 6 6 3Z"></path>
+                <path d="M12 8c0-3.5 3.8-5 6-3 2.5 2.3 1 6-6 3Z"></path>
+              </svg></span>
+            <div>
+              <h3>Offrez une carte cadeau vintage</h3>
+              <p>Un anniversaire ? Créez la surprise ultime. Nos sublimes cartes cadeaux personnalisées sont disponibles
+                pour
+                chacune de nos formules et valables l'année entière.</p>
+            </div>
+            <a href="#contact" class="btn btn-primary">Offrir une vraie carte cadeau</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════ À VENDRE ════════════════ -->
+    <section id="a-vendre" class="section" aria-labelledby="vente-title">
+      <div class="container">
+        <p class="section-label">L'Atelier des collectionneurs</p>
+        <h2 id="vente-title" class="section-title">Nos véhicules<br>anciens à acheter</h2>
+        <p class="section-intro">
+          Vous avez succombé au charme de nos engins ?
+          Nous vendons régulièrement des anciennes pièces fiabilisées par notre atelier basés dans le Sud Mayenne.
+        </p>
+
+        <div class="vente-intro-banner" role="note">
+          <span class="vente-intro-icon" aria-hidden="true">🔧</span>
+          <div>
+            <p>
+              <strong>Chaque véhicule est vendu révisé, avec contrôle technique à jour.</strong>
+              Nos mécaniciens effectuent une remise en état complète : carrosserie, moteur, freins et éclairage.
+              Une facture détaillée et un historique d'entretien vous sont remis à la vente.
+            </p>
+          </div>
+        </div>
+
+        <div class="vente-grid">
+
+          <!-- Annonce 1 -->
+          <article class="vente-card" aria-labelledby="vente-1-title">
+            <div class="vente-img-wrap">
+              <img src="vente_mobylettes.png" alt="Peugeot 103 MVL bleu pervenche 1976, restaurée, cadre renforcé"
+                loading="lazy" />
+              <span class="vente-status vente-status-dispo" aria-label="Disponible">Disponible</span>
+            </div>
+            <div class="vente-body">
+              <h3 id="vente-1-title">Peugeot 103 MVL — 1976</h3>
+              <div class="vente-specs">
+                <span class="vente-spec">50 cc</span>
+                <span class="vente-spec">Bleu pervenche</span>
+                <span class="vente-spec">Restaurée 2024</span>
+                <span class="vente-spec">CT à jour</span>
+              </div>
+              <p class="vente-desc">
+                Moteur révisé, carburateur nettoyé, pneumatiques neufs, peinture d'origine conservée.
+                Idéale pour débuter ou pour la collection.
+              </p>
+              <div class="vente-price-row">
+                <div class="vente-price">
+                  1 200 €
+                  <small>Prix net · facture fournie</small>
+                </div>
+                <a href="#contact" class="btn btn-primary">Me renseigner</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Annonce 2 -->
+          <article class="vente-card" aria-labelledby="vente-2-title">
+            <div class="vente-img-wrap">
+              <img src="fleet_mobylettes.png"
+                alt="Motobécane AV88 orange brique 1979, restaurée avec porte-bagages d'époque" loading="lazy" />
+              <span class="vente-status vente-status-dispo" aria-label="Disponible">Disponible</span>
+            </div>
+            <div class="vente-body">
+              <h3 id="vente-2-title">Motobécane AV88 — 1979</h3>
+              <div class="vente-specs">
+                <span class="vente-spec">50 cc</span>
+                <span class="vente-spec">Orange brique</span>
+                <span class="vente-spec">Restaurée 2023</span>
+                <span class="vente-spec">CT à jour</span>
+              </div>
+              <p class="vente-desc">
+                Emblématique AV88 avec son guidon "papillon". Porte-bagages et sacoche
+                d'époque inclus. Roule parfaitement, idéale pour les événements.
+              </p>
+              <div class="vente-price-row">
+                <div class="vente-price">
+                  950 €
+                  <small>Prix net · facture fournie</small>
+                </div>
+                <a href="#contact" class="btn btn-primary">Me renseigner</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Annonce 3 — Réservée -->
+          <article class="vente-card" aria-labelledby="vente-3-title">
+            <div class="vente-img-wrap">
+              <img src="hero.png" alt="Peugeot 103 SP verte 1982, en cours de restauration" loading="lazy" />
+              <span class="vente-status vente-status-reserv" aria-label="Réservée">Réservée</span>
+            </div>
+            <div class="vente-body">
+              <h3 id="vente-3-title">Peugeot 103 SP — 1982</h3>
+              <div class="vente-specs">
+                <span class="vente-spec">50 cc</span>
+                <span class="vente-spec">Vert bocage</span>
+                <span class="vente-spec">En restauration</span>
+              </div>
+              <p class="vente-desc">
+                En cours de restauration complète. Disponible à l'été 2025.
+                Possibilité de s'inscrire sur liste d'attente pour être prévenu en priorité.
+              </p>
+              <div class="vente-price-row">
+                <div class="vente-price">
+                  ~1 100 €
+                  <small>Estimation finale à confirmer</small>
+                </div>
+                <a href="#contact" class="btn btn-outline">Liste d'attente</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="vente-cta-banner">
+          <h3>Vous cherchez un modèle particulier ?</h3>
+          <p>
+            Nous restaurons régulièrement de nouvelles machines et disposons d'un réseau
+            de collectionneurs en Mayenne. Contactez-nous avec votre demande,
+            nous ferons notre possible pour vous trouver la mobylette de vos rêves.
+          </p>
+          <a href="#contact" class="btn btn-primary">Nous contacter pour une recherche</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════ TÉMOIGNAGES ════════════════ -->
+    <section id="temoignages" class="section section-alt" aria-labelledby="temoignages-title">
+      <div class="container">
+        <p class="section-label">Avis clients</p>
+        <h2 id="temoignages-title" class="section-title">Ils ont adoré<br>l'expérience !</h2>
+
+        <div class="video-testimonial">
+          <div class="video-placeholder" role="img" aria-label="Espace vidéo témoignage client – à intégrer">
+            <div class="video-play-btn" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="12" fill="rgba(255,255,255,0.12)" />
+                <polygon points="10,8 16,12 10,16" fill="white" />
+              </svg>
+            </div>
+            <p>Vidéo témoignage client</p>
+            <p class="video-note">Votre vidéo ici — intégrer via une balise &lt;iframe&gt; YouTube ou Vimeo</p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+
+          <article class="review-card" aria-labelledby="review-1">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>« Une journée magnifique avec mon mari ! Les mobylettes étaient impeccables,
+                les itinéraires super bien pensés. La sacoche d'époque, c'est le petit plus qui fait tout. »</p>
+            </blockquote>
+            <footer>
+              <div class="reviewer-avatar" aria-hidden="true">MS</div>
+              <div>
+                <strong id="review-1">Marie-Sophie D.</strong>
+                <span class="reviewer-source">via Google · Juin 2024</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="review-card" aria-labelledby="review-2">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>« Notre JGA en mobylette vintage : absolument parfait ! Toute la bande a adoré.
+                L'accueil est chaleureux, les motos en parfait état. Un super souvenir pour la vie ! »</p>
+            </blockquote>
+            <footer>
+              <div class="reviewer-avatar" aria-hidden="true">TL</div>
+              <div>
+                <strong id="review-2">Thomas L.</strong>
+                <span class="reviewer-source">via Trustpilot · Août 2024</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="review-card" aria-labelledby="review-3">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>« Notre entreprise a choisi cette activité pour son séminaire. Résultat :
+                des éclats de rire, des souvenirs plein la tête ! Très pro, très bien organisé. »</p>
+            </blockquote>
+            <footer>
+              <div class="reviewer-avatar" aria-hidden="true">CB</div>
+              <div>
+                <strong id="review-3">Claire B.</strong>
+                <span class="reviewer-source">Séminaire entreprise · Sept. 2024</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+
+        <div class="reviews-stats" aria-label="Statistiques d'avis clients">
+          <div class="stat">
+            <span class="stat-number">4.9/5</span>
+            <span class="stat-label">Note moyenne</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">127</span>
+            <span class="stat-label">Avis clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">98 %</span>
+            <span class="stat-label">Recommandent</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════ FAQ ════════════════ -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <p class="section-label">Questions fréquentes</p>
+        <h2 id="faq-title" class="section-title">Tout ce que vous<br>voulez savoir</h2>
+
+        <dl class="faq-list">
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                Faut-il un permis pour piloter une mobylette ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+              <p>Nos mobylettes sont des 50 cc. Le <strong>BSR (Brevet de Sécurité Routière)</strong>
+                est requis si vous êtes né·e après le 1er janvier 1988. Sinon, tout permis voiture suffit.
+                Pas de permis moto nécessaire. Nous proposons une initiation gratuite de 15 min sur place.</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                Quelle est la différence entre la location libre et la balade guidée ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+              <p>En <strong>location libre</strong>, vous partez avec nos itinéraires fléchés et êtes 100 % autonomes.
+                La <strong>balade guidée</strong> comprend un guide local qui vous accompagne tout au long du parcours,
+                commente les paysages, s'arrête sur des points d'intérêt et partage des anecdotes. Idéal pour
+                les personnes qui préfèrent être accompagnées ou qui ne connaissent pas la région.</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                Que se passe-t-il en cas de panne pendant la balade ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+              <p>Chaque locataire dispose de notre <strong>numéro d'assistance directe</strong>.
+                En cas de panne, un véhicule de dépannage intervient sous <strong>2 heures maximum</strong>.
+                Le temps perdu est restitué ou remboursé au prorata. Nos mobylettes sont révisées avant
+                chaque départ, mais la mécanique reste humaine !</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                Quelle est l'assurance incluse ? À quoi sert la caution ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+              <p>Tous nos véhicules sont couverts en <strong>responsabilité civile</strong>.
+                La <strong>caution de 300 €</strong> (chèque non encaissé ou empreinte CB) sert à couvrir
+                d'éventuels dommages causés par imprudence du conducteur. Elle est intégralement
+                restituée à la remise du véhicule en bon état.</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+                À partir de quel âge peut-on louer ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+              <p>La location est ouverte dès <strong>18 ans avec BSR ou Permis B.</strong>
+                Pas d'âge maximum ! Nous avons accueilli des locataires jusqu'à 79 ans.
+                Une initiation de 15 min est proposée gratuitement à toute personne qui en aurait besoin.</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">
+                Comment réserver ? Faut-il verser un acompte ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+              <p>Remplissez le formulaire ci-dessous ou appelez-nous. Nous confirmons la disponibilité
+                sous 24 h. Un <strong>acompte de 30 %</strong> est demandé pour valider la réservation.
+                Le solde est réglé le jour J en espèces ou par CB. Annulation gratuite jusqu'à 48 h avant.</p>
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" id="faq-q7" aria-expanded="false" aria-controls="faq-a7">
+                La location est-elle possible par mauvais temps ?
+                <svg class="faq-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </dt>
+            <dd class="faq-answer" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
+              <p>En <strong>pluie légère</strong>, la balade peut se faire avec des ponchos mis à disposition.
+                En cas d'<strong>orage ou conditions dangereuses</strong>, nous proposons de décaler la
+                réservation sans frais. La sécurité prime toujours !</p>
+            </dd>
+          </div>
+
+        </dl>
+      </div>
+    </section>
+
+    <!-- ════════════════ CONTACT ════════════════ -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="section-label">Contactez-nous</p>
+        <h2 id="contact-title" class="section-title">Réservez votre<br>aventure vintage !</h2>
+        <p class="section-intro">
+          Remplissez le formulaire, nous vous répondons sous 24 h.
+          Pour les urgences ou les événements : appelez-nous directement.
+        </p>
+
+        <div class="contact-layout">
+
+          <aside class="contact-info" aria-label="Coordonnées et horaires">
+            <div class="contact-info-block">
+              <h3>📍 Où nous trouver</h3>
+              <address>
+                <p>Balades Vintage Mayenne<br>
+                  [Votre adresse]<br>
+                  53000 Laval, Mayenne (53)</p>
+              </address>
+            </div>
+            <div class="contact-info-block">
+              <h3>🕐 Horaires d'accueil</h3>
+              <table class="hours-table" aria-label="Horaires d'ouverture">
+                <tbody>
+                  <tr>
+                    <td>Lun – Ven</td>
+                    <td>9 h – 18 h</td>
+                  </tr>
+                  <tr>
+                    <td>Samedi</td>
+                    <td>8 h – 19 h</td>
+                  </tr>
+                  <tr>
+                    <td>Dimanche</td>
+                    <td>9 h – 17 h</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="contact-info-block">
+              <h3>📞 Nous appeler ou écrire</h3>
+              <p><a href="tel:+33600000000" class="contact-link">06 00 00 00 00</a></p>
+              <p><a href="mailto:contact@balades-vintage-mayenne.fr"
+                  class="contact-link">contact@balades-vintage-mayenne.fr</a></p>
+            </div>
+            <div class="contact-social" aria-label="Réseaux sociaux">
+              <a href="#" class="social-link" aria-label="Notre page Facebook" rel="noopener noreferrer">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                Facebook
+              </a>
+              <a href="#" class="social-link" aria-label="Notre compte Instagram" rel="noopener noreferrer">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                Instagram
+              </a>
+            </div>
+          </aside>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate
+              aria-label="Formulaire de réservation ou de demande de devis">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="prenom">Prénom <span class="required" aria-label="obligatoire">*</span></label>
+                  <input type="text" id="prenom" name="prenom" required autocomplete="given-name"
+                    placeholder="Votre prénom" />
+                </div>
+                <div class="form-group">
+                  <label for="nom">Nom <span class="required" aria-label="obligatoire">*</span></label>
+                  <input type="text" id="nom" name="nom" required autocomplete="family-name" placeholder="Votre nom" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email <span class="required" aria-label="obligatoire">*</span></label>
+                  <input type="email" id="email" name="email" required autocomplete="email"
+                    placeholder="votre@email.fr" />
+                </div>
+                <div class="form-group">
+                  <label for="telephone">Téléphone</label>
+                  <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="06 XX XX XX XX" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Date souhaitée <span class="required" aria-label="obligatoire">*</span></label>
+                  <input type="date" id="date" name="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="personnes">Nombre de personnes <span class="required"
+                      aria-label="obligatoire">*</span></label>
+                  <select id="personnes" name="personnes" required>
+                    <option value="" disabled selected>Choisir…</option>
+                    <option value="1">1 personne</option>
+                    <option value="2">2 personnes</option>
+                    <option value="3-5">3 à 5 personnes</option>
+                    <option value="6-10">6 à 10 personnes</option>
+                    <option value="10+">Plus de 10 personnes</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="type-evenement">Type de prestation <span class="required"
+                      aria-label="obligatoire">*</span></label>
+                  <select id="type-evenement" name="type-evenement" required>
+                    <option value="" disabled selected>Choisir…</option>
+                    <option value="libre-2h">Location libre – 2 h</option>
+                    <option value="libre-4h">Location libre – Demi-journée 4 h</option>
+                    <option value="libre-8h">Location libre – Journée 8 h</option>
+                    <option value="guide-2h">Balade guidée – 2 h</option>
+                    <option value="guide-4h">Balade guidée – Demi-journée 4 h</option>
+                    <option value="guide-8h">Balade guidée – Journée 8 h</option>
+                    <option value="mariage">Mariage</option>
+                    <option value="evg-evjf">EVG / EVJF</option>
+                    <option value="seminaire">Séminaire / Team building</option>
+                    <option value="anniversaire">Anniversaire</option>
+                    <option value="carte-cadeau">Carte cadeau</option>
+                    <option value="achat">Achat d'un véhicule</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="duree">Durée souhaitée</label>
+                  <select id="duree" name="duree">
+                    <option value="" disabled selected>Choisir…</option>
+                    <option value="2h">2 heures</option>
+                    <option value="4h">Demi-journée (4 h)</option>
+                    <option value="8h">Journée complète (8 h)</option>
+                    <option value="plusieurs-jours">Plusieurs jours</option>
+                    <option value="nc">Non concerné</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" rows="4"
+                  placeholder="Précisez vos envies, vos contraintes, vos questions…"></textarea>
+              </div>
+
+              <div class="form-group form-check-group">
+                <input type="checkbox" id="rgpd" name="rgpd" required />
+                <label for="rgpd">
+                  J'accepte que mes données soient utilisées pour répondre à ma demande,
+                  conformément à la <a href="#mentions-legales">politique de confidentialité</a>.
+                  <span class="required" aria-label="obligatoire">*</span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-large btn-full" id="submit-btn">
+                <span>Envoyer ma demande</span>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+
+              <div class="form-success" id="form-success" aria-live="polite" hidden>
+                <span aria-hidden="true">✓</span>
+                Merci ! Votre demande a bien été envoyée. Nous vous répondons sous 24 h.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="site-footer" id="mentions-legales" aria-label="Pied de page">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <span class="logo-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5.5" cy="17.5" r="2.5"></circle>
+            <circle cx="18.5" cy="17.5" r="2.5"></circle>
+            <path d="M15 6a3 3 0 1 0-6 0v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V6z"></path>
+            <path d="M12 10v4"></path>
+            <path d="M8.5 14H4v-1.5a3.5 3.5 0 0 1 3.5-3.5h0"></path>
+            <path d="M15.5 14H20v-1.5a3.5 3.5 0 0 0-3.5-3.5h0"></path>
+          </svg></span>
+        <span class="footer-brand-name">Balades Vintage<br>Mayenne</span>
+        <p class="footer-tagline">L'esprit vintage, le temps d'une balade.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens du pied de page">
+        <ul>
+          <li><a href="#services">Nos formules</a></li>
+          <li><a href="#flotte">La Flotte</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#a-vendre">À vendre</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Confidentialité</a></li>
+          <li><a href="#">CGV</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-img-wrap" aria-hidden="true">
+        <img src="hero.png" alt="" loading="lazy" />
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Balades Vintage Mayenne – Tous droits réservés</p>
+      <p>SIRET : XXX XXX XXX XXXXX</p>
+      <p>Conçu avec soin en Mayenne</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
